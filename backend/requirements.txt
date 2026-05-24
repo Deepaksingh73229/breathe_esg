@@ -1,0 +1,28 @@
+# Breathe ESG Backend Dependencies
+# All versions pinned to latest stable as of 2026-05-24
+
+# Core Framework
+Django==5.2                      # LTS release, stable for enterprise prototypes
+djangorestframework==3.16        # API layer with serializers, viewsets, authentication
+django-cors-headers==4.7         # CORS handling for React frontend integration
+django-filter==25.1              # Advanced filtering for API endpoints
+
+# Database
+psycopg2-binary==2.9.10          # PostgreSQL adapter (binary for easy deployment)
+
+# Data Processing
+pandas==2.2.3                    # CSV parsing, DataFrame operations for ingestion pipelines
+numpy==2.2.4                     # Numerical operations (distance calc, unit conversions)
+python-dateutil==2.9.0           # Robust date parsing for SAP date format chaos
+
+# Environment & Deployment
+python-dotenv==1.1.0             # Load environment variables from .env file
+gunicorn==23.0.0                 # WSGI HTTP server for production deployment
+whitenoise==6.9.0                # Serve static files in production without nginx
+
+# Utilities
+celery==5.5.1                    # Background task queue (for future async ingestion)
+redis==5.3.0                     # Message broker for Celery / caching layer
+
+# Development & Testing
+pytest-django==4.11.0            # Testing framework (optional but good practice)
